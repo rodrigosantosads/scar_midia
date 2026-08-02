@@ -8,29 +8,31 @@
 
 ## Cores
 
-- **Fundo principal:**
+- **Fundo principal:** #0c1428
 
-- **Cor de destaque / CTA:**
+- **Cor de destaque / CTA:** *(ainda não definida — preencher quando decidir)*
 
-- **Texto principal:**
+- **Texto principal:** #ffffff
 
-- **Fundo alternativo / cards:**
+- **Fundo alternativo / cards:** *(ainda não definido)*
 
-- **Cor proibida:**
+- **Cor proibida:** *(ainda não definida)*
 
 ---
 
 ## Tipografia
 
-- **Títulos e destaques:**
+- **Títulos e destaques:** Noto Serif
 
-- **Corpo, subtítulos e botões:**
+- **Corpo, subtítulos e botões:** *(ainda não definida — usar Noto Serif como padrão provisório)*
 
-- **Peso do título:**
+- **Peso do título:** *(ainda não definido)*
 
 ---
 
 ## Estilo geral
+
+Fundo escuro (#0c1428) com texto branco. Marca com a sigla "SM" centralizada.
 
 ---
 
@@ -49,7 +51,7 @@
 
 ## Logo
 
-- **Arquivo:** *(ex: identidade/logo.png ou identidade/logo.svg)*
+- **Arquivo:** identidade/logo.png
 - **Versão pra fundo escuro:** *(se tiver — ex: identidade/logo-branco.png)*
 - **Onde usar:** slide final do carrossel (CTA), header de propostas, slides de apresentação
 - **Tamanho sugerido:** largura entre 120-200px nos HTMLs

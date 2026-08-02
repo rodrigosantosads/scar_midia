@@ -113,3 +113,72 @@ Quando o usuário pedir skill nova:
 4. Se a skill precisar de arquivos de apoio (templates, exemplos),
    criar dentro da pasta da skill
 5. Seguir o fluxo da skill-creator nativa do Claude Code
+
+---
+
+# Scar Mídia
+
+> Operação da Scar Mídia. Aqui ficam clientes, propostas, conteúdo e
+> entregas de marketing digital.
+
+**Estrutura de pastas:**
+- `_memoria/` — quem é a Scar Mídia, como falamos, foco atual
+- `identidade/` — marca da Scar Mídia (aplicada nas peças internas)
+- `clientes/` — uma subpasta por cliente, autossuficiente
+- `briefings/` — briefings antes de virar cliente
+- `propostas/` — propostas em andamento
+- `marketing/` — conteúdo institucional da Scar Mídia
+- `saidas/` — documentos pontuais, análises
+- `dados/` — arquivos a analisar (relatórios de cliente, exports)
+
+## Sobre a agência
+
+Somos uma agência de marketing digital especializada em clínicas
+odontológicas. Atendemos donos de clínicas odontológicas e dentistas
+que precisam de mais clientes e profissionalizar o negócio para o
+digital. Serviços principais:
+
+- Prospecção de leads B2B
+- CRM inteligente com IA integrada
+- Estúdio de conteúdo (Instagram + WhatsApp)
+- Site profissional
+- Financeiro integrado e métricas ao vivo
+
+Time: 1 pessoa (solo).
+
+## Clientes ativos
+
+[O `/atualizar` mantém isso sincronizado com as pastas em `clientes/`.]
+
+## O que mais produzimos aqui
+
+- Propostas comerciais pra novos clientes
+- Conteúdo, relatórios de métricas, campanhas
+
+## Tom de voz
+
+Direto, curto, sem enrolação. Foca em apontar valor prático rápido e
+propor o próximo passo com clareza — como em: "Olá Jessi, notei
+algumas coisas no seu site que são fáceis de corrigir. Criei uma nova
+versão otimizada para gerar mais leads. Quer dar uma olhada?"
+
+Evitar: jargões de guru ("alavancar", "sinergia", "escalar 10x"),
+promessas milagrosas, textos genéricos.
+
+## Regras do sistema
+
+- Cliente novo → criar pasta `clientes/<Nome>/` com briefing, estratégia
+  e subpastas conforme as entregas contratadas
+- Proposta nova → `propostas/<cliente>-<data>.html` antes de fechar
+- Casos de sucesso ficam em `clientes/<Nome>/caso.md` (reuso em pitches)
+
+## Ferramentas conectadas
+
+- [ ] Notion
+- [ ] Gmail
+- [ ] Google Calendar
+- [ ] Canva
+- [ ] Meta Ads
+- [ ] Google Ads
+
+*(Marcar conforme for instalando os MCPs)*
