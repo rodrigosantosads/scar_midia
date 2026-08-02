@@ -1,0 +1,90 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+---
+
+<Layout title="Blog">
+  <section class="blog-list">
+    <div class="wrap">
+      <h1>Blog</h1>
+      <p class="section-sub">Conteúdo sobre marketing digital pra clínicas odontológicas.</p>
+
+      {posts.length === 0 && <p>Nenhum post publicado ainda.</p>}
+
+      <div class="posts">
+        {posts.map((post) => (
+          <a href={`/blog/${post.id}/`} class="post-card">
+            {post.data.cover && <img src={post.data.cover} alt={post.data.title} />}
+            <div class="post-card-body">
+              <h2>{post.data.title}</h2>
+              <p>{post.data.description}</p>
+              <time datetime={post.data.date.toISOString()}>
+                {post.data.date.toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' })}
+              </time>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .blog-list {
+      padding-top: 140px;
+    }
+
+    .section-sub {
+      margin-bottom: 2.5em;
+    }
+
+    .posts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .post-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .post-card:hover {
+      border-color: var(--accent);
+    }
+
+    .post-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+
+    .post-card-body {
+      padding: 20px;
+    }
+
+    .post-card-body h2 {
+      font-size: 1.1rem;
+      margin-bottom: 0.4em;
+    }
+
+    .post-card-body p {
+      font-size: 0.92rem;
+      margin-bottom: 0.8em;
+    }
+
+    .post-card-body time {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+  </style>
+</Layout>

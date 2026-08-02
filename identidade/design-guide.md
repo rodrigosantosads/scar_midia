@@ -10,7 +10,7 @@
 
 - **Fundo principal:** #0c1428
 
-- **Cor de destaque / CTA:** *(ainda não definida — preencher quando decidir)*
+- **Cor de destaque / CTA:** #d4af37 (dourado/âmbar)
 
 - **Texto principal:** #ffffff
 
@@ -24,7 +24,7 @@
 
 - **Títulos e destaques:** Noto Serif
 
-- **Corpo, subtítulos e botões:** *(ainda não definida — usar Noto Serif como padrão provisório)*
+- **Corpo, subtítulos e botões:** Inter
 
 - **Peso do título:** *(ainda não definido)*
 

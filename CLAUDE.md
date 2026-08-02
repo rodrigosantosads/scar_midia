@@ -130,6 +130,7 @@ Quando o usuário pedir skill nova:
 - `marketing/` — conteúdo institucional da Scar Mídia
 - `saidas/` — documentos pontuais, análises
 - `dados/` — arquivos a analisar (relatórios de cliente, exports)
+- `site/` — site institucional em Astro (home + blog), CLAUDE.md próprio
 
 ## Sobre a agência
 

@@ -1,0 +1,225 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const servicos = [
+  {
+    titulo: 'Prospecção de leads B2B',
+    texto: 'Encontramos e abordamos clínicas com potencial real de fechamento, sem depender de indicação.',
+  },
+  {
+    titulo: 'CRM inteligente com IA',
+    texto: 'Cada lead organizado, com IA ajudando a priorizar quem está mais perto de fechar.',
+  },
+  {
+    titulo: 'Estúdio de conteúdo',
+    texto: 'Instagram e WhatsApp com conteúdo pensado pra atrair pacientes, não só curtidas.',
+  },
+  {
+    titulo: 'Site profissional',
+    texto: 'Página rápida, feita pra converter visita em contato — não só bonita.',
+  },
+  {
+    titulo: 'Financeiro e métricas ao vivo',
+    texto: 'Você acompanha o retorno de cada ação em tempo real, sem planilha manual.',
+  },
+];
+---
+
+<Layout title="Marketing digital para clínicas odontológicas">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <h1>Mais pacientes pra sua clínica, sem depender de indicação.</h1>
+      <p class="hero-sub">
+        Cuidamos da prospecção, do conteúdo e do site da sua clínica odontológica —
+        pra você focar no consultório enquanto a demanda chega de forma previsível.
+      </p>
+      <div class="hero-actions">
+        <a href="#contato" class="btn btn-primary">Quero mais pacientes</a>
+        <a href="#servicos" class="btn btn-secondary">Ver serviços</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="wrap">
+      <h2>O que fazemos</h2>
+      <p class="section-sub">Tudo que a sua clínica precisa pra crescer no digital, em um só lugar.</p>
+      <div class="grid-servicos">
+        {servicos.map((s) => (
+          <div class="card">
+            <h3>{s.titulo}</h3>
+            <p>{s.texto}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="sobre">
+    <div class="wrap sobre-inner">
+      <h2>Sobre a Scar Mídia</h2>
+      <p>
+        Somos uma agência de marketing digital especializada em clínicas odontológicas.
+        Trabalhamos direto com donos de clínica e dentistas que querem mais pacientes e
+        um negócio mais profissional — sem jargão, sem promessa milagrosa, com processo
+        claro do primeiro contato até o paciente na cadeira.
+      </p>
+    </div>
+  </section>
+
+  <section id="contato" class="contato">
+    <div class="wrap contato-inner">
+      <h2>Vamos conversar</h2>
+      <p class="section-sub">
+        Conta um pouco sobre sua clínica e o que está travando o crescimento hoje.
+        Respondemos rápido.
+      </p>
+      <form
+        name="contato"
+        method="POST"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+        class="form"
+      >
+        <input type="hidden" name="form-name" value="contato" />
+        <p class="hidden-field">
+          <label>Não preencha: <input name="bot-field" /></label>
+        </p>
+        <div class="form-row">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" required />
+        </div>
+        <div class="form-row">
+          <label for="clinica">Clínica</label>
+          <input id="clinica" name="clinica" type="text" />
+        </div>
+        <div class="form-row">
+          <label for="whatsapp">WhatsApp</label>
+          <input id="whatsapp" name="whatsapp" type="tel" required />
+        </div>
+        <div class="form-row">
+          <label for="mensagem">O que está travando o crescimento hoje?</label>
+          <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <style>
+    .hero {
+      padding: 140px 0 96px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 760px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      margin-bottom: 0.6em;
+    }
+
+    .hero-sub {
+      font-size: 1.15rem;
+      max-width: 620px;
+      margin: 0 auto 2em;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .section-sub {
+      font-size: 1.05rem;
+      max-width: 560px;
+      margin-bottom: 2.5em;
+    }
+
+    .grid-servicos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.4em;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .sobre {
+      background: var(--bg-alt);
+    }
+
+    .sobre-inner {
+      max-width: 720px;
+    }
+
+    .contato-inner {
+      max-width: 560px;
+    }
+
+    .form {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-top: 8px;
+    }
+
+    .hidden-field {
+      display: none;
+    }
+
+    .form-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-row label {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .form-row input,
+    .form-row textarea {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 1rem;
+    }
+
+    .form-row input:focus,
+    .form-row textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .form button {
+      align-self: flex-start;
+      border: none;
+      cursor: pointer;
+      font-family: var(--font-body);
+      font-size: 1rem;
+    }
+  </style>
+</Layout>
